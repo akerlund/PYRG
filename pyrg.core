@@ -1,0 +1,14 @@
+CAPI=2:
+name: "akerlund::pyrg:0"
+description: "Python register generator - AXI4 register interface RTL"
+
+filesets:
+  rtl:
+    files:
+      - rtl/axi4_reg_if.sv
+    file_type: systemVerilogSource
+
+targets:
+  default:
+    filesets:
+      - rtl
